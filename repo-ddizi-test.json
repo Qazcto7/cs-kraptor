@@ -4,6 +4,6 @@
   "description": "Ddizi playback recovery test",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/ddizi-recovery-20260913/plugins-ddizi-test.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/ddizi-recovery-20260913/plugins-ddizi-test.json"
   ]
 }

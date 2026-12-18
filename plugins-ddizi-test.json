@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/ddizi-recovery-20260913/Ddizi.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/ddizi-recovery-20260913/Ddizi.cs3",
     "status": 1,
     "version": 38,
     "name": "Ddizi",
@@ -11,7 +11,7 @@
     ],
     "description": "DDizi.im için güncel CloudStream eklentisi",
     "fileSize": 19260,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
