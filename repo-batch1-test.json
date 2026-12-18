@@ -3,6 +3,6 @@
   "description": "Güncel test paketi: Ddizi, AnimeciX, FilmMakinesi, HDFilmCehennemi",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/provider-batch1-20260913/plugins-batch1-test.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/provider-batch1-20260913/plugins-batch1-test.json"
   ]
 }

@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/provider-batch1-20260913/AnimeciX.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/provider-batch1-20260913/AnimeciX.cs3",
     "status": 1,
     "version": 77,
     "name": "AnimeciX",
@@ -12,7 +12,7 @@
     ],
     "description": "AnimeciX, animeleri keşfedebileceğiniz ve animeler hakkında her şeyi öğrenebileceğiniz bir paylaşım platformudur.",
     "fileSize": 27656,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "Anime"
@@ -22,7 +22,7 @@
     "fileHash": "sha256-1bdd34835ddb3e7650c6eff1d9f0afe0dd36c08d60b873d9ed721d73cbe8a111"
   },
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/provider-batch1-20260913/Ddizi.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/provider-batch1-20260913/Ddizi.cs3",
     "status": 1,
     "version": 22,
     "name": "Ddizi",
@@ -32,7 +32,7 @@
     ],
     "description": "DDizi.im için Cloudstream eklentisi",
     "fileSize": 20110,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
@@ -42,7 +42,7 @@
     "fileHash": "sha256-47e75d5eb583ed98fb54324a73028da5f35775e910f3e6a5e78cd00effa786a9"
   },
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/provider-batch1-20260913/FilmMakinesi.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/provider-batch1-20260913/FilmMakinesi.cs3",
     "status": 1,
     "version": 68,
     "name": "FilmMakinesi",
@@ -53,7 +53,7 @@
     ],
     "description": "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi.",
     "fileSize": 34453,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "Movie"
@@ -63,7 +63,7 @@
     "fileHash": "sha256-728dbbe402f461cd12f004dee1822dcaafe72d68ee23c514c45237c3d52f2398"
   },
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/provider-batch1-20260913/HDFilmCehennemi.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/provider-batch1-20260913/HDFilmCehennemi.cs3",
     "status": 1,
     "version": 87,
     "name": "HDFilmCehennemi",
@@ -74,7 +74,7 @@
     ],
     "description": "Türkiye'nin en hızlı hd film izleme sitesi",
     "fileSize": 33181,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "Movie",
