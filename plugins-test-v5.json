@@ -1,6 +1,6 @@
 [
     {
-        "url":  "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/test-dramadizilerim-v4-20260922/DramaDizilerim.cs3",
+        "url":  "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/test-dramadizilerim-v4-20260922/DramaDizilerim.cs3",
         "status":  1,
         "version":  5,
         "name":  "DramaDizilerim Test",
@@ -11,7 +11,7 @@
                     ],
         "description":  "Temporary v5 physical test: lazy-player + direct-stream recovery.",
         "fileSize":  35038,
-        "repositoryUrl":  "https://github.com/etumen/cs-kraptor",
+        "repositoryUrl":  "https://github.com/Qazcto7/cs-kraptor",
         "language":  "tr",
         "tvTypes":  [
                         "TvSeries"
