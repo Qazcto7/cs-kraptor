@@ -1,5 +1,5 @@
 [{
-    "url":  "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/dramadizilerim-test-20260922/DramaDizilerim.cs3",
+    "url":  "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/dramadizilerim-test-20260922/DramaDizilerim.cs3",
     "status":  1,
     "version":  6,
     "name":  "DramaDizilerim",
@@ -10,7 +10,7 @@
                 ],
     "description":  "NetShort, DramaBox, ReelShort ve diger kisa dizi kaynaklari icin DramaDizilerim test surumu.",
     "fileSize":  34997,
-    "repositoryUrl":  "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl":  "https://github.com/Qazcto7/cs-kraptor",
     "language":  "tr",
     "tvTypes":  [
                     "TvSeries"

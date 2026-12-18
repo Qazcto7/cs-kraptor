@@ -3,6 +3,6 @@
     "description":  "DramaDizilerim extractor recovery test",
     "manifestVersion":  1,
     "pluginLists":  [
-                        "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/dramadizilerim-test-20260922/plugins-drama-test.json"
+                        "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/dramadizilerim-test-20260922/plugins-drama-test.json"
                     ]
 }

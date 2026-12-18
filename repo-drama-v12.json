@@ -3,6 +3,6 @@
   "description": "Sequential prefetch + retry backoff validation",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/dramadizilerim-test-20260922/plugins-drama-v12.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/dramadizilerim-test-20260922/plugins-drama-v12.json"
   ]
 }

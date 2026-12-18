@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/dramadizilerim-test-20260922/DramaDizilerim.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/dramadizilerim-test-20260922/DramaDizilerim.cs3",
     "status": 1,
     "version": 11,
     "name": "DramaDizilerimV11Test",
@@ -8,7 +8,7 @@
     "authors": ["blackhope01", "etumen"],
     "description": "Relay + vertical episode parser + DramaBite, StarShort, MoboReels.",
     "fileSize": 52317,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": ["TvSeries"],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dramadizilerim.com&sz=%size%",
