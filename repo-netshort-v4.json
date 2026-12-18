@@ -4,6 +4,6 @@
   "description": "NetShort v4 cache-isolated final TV test repository.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/plugins-netshort-v4.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/plugins-netshort-v4.json"
   ]
 }

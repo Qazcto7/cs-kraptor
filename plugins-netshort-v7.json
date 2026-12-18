@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/NetShort-v7.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/NetShort-v7.cs3",
     "status": 3,
     "version": 7,
     "name": "NetShort v7 LAB",
@@ -8,7 +8,7 @@
     "authors": ["etumen"],
     "description": "[LAB v7 CLEAN] NetShort playback + episode-chain validation. Subtitle encoding uses CloudStream UTF-8 setting.",
     "fileSize": 21610,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": ["TvSeries"],
     "iconUrl": "https://www.google.com/s2/favicons?domain=netshort.com&sz=128",

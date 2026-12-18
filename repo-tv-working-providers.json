@@ -4,6 +4,6 @@
   "description": "Exact provider artifacts recovered from the working Toshiba TV.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/plugins-tv-working-providers.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/plugins-tv-working-providers.json"
   ]
 }

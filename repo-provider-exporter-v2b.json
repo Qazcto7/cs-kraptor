@@ -4,6 +4,6 @@
   "description": "Temporary MediaStore recovery utility. Remove after export.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/plugins-provider-exporter-v2b.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/plugins-provider-exporter-v2b.json"
   ]
 }

@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/NetShortLab-v9.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/NetShortLab-v9.cs3",
     "status": 3,
     "version": 9,
     "name": "NetShort LAB v9",
@@ -10,7 +10,7 @@
     ],
     "description": "[LAB v9] NetShort test provider isolated from production. Turkish subtitle tag normalized for CloudStream auto-select.",
     "fileSize": 21696,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "TvSeries"

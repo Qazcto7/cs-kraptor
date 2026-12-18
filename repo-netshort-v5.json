@@ -4,6 +4,6 @@
   "description": "NetShort v5 tam katalog arama testi.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/plugins-netshort-v5.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/plugins-netshort-v5.json"
   ]
 }

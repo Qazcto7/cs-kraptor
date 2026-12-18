@@ -4,6 +4,6 @@
   "description": "NetShort v6 için izole test deposu. Production Kraptor listesinden ayrıdır.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/plugins-netshort-v1.json"
+    "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/plugins-netshort-v1.json"
   ]
 }

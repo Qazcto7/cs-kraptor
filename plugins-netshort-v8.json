@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/netshort-v1-builds/NetShort-v8.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/netshort-v1-builds/NetShort-v8.cs3",
     "status": 3,
     "version": 8,
     "name": "NetShort v8 LAB",
@@ -10,7 +10,7 @@
     ],
     "description": "[LAB v8] NetShort playback + episode-chain validation. Turkish subtitle tag normalized for CloudStream auto-select.",
     "fileSize": 21689,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "TvSeries"
