@@ -1,6 +1,6 @@
 [
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/rectv-inatbox-audit-20260913/RecTV.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/rectv-inatbox-audit-20260913/RecTV.cs3",
     "status": 3,
     "version": 30,
     "name": "RecTV",
@@ -12,7 +12,7 @@
     ],
     "description": "[AUDIT TEST - kod mantığı değiştirilmedi, recovered baseline] RecTV: film, dizi ve canlı yayın kategorileri için cihaz doğrulama paketi.",
     "fileSize": 56864,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "Movie",
@@ -24,7 +24,7 @@
     "fileHash": "sha256-3a869b4e1f14de9761e82079df11cd2ad4d1839b99d367ce46b4b770f9b75d11"
   },
   {
-    "url": "https://raw.githubusercontent.com/etumen/cs-kraptor/fix/rectv-inatbox-audit-20260913/InatBox.cs3",
+    "url": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/fix/rectv-inatbox-audit-20260913/InatBox.cs3",
     "status": 3,
     "version": 55,
     "name": "InatBox",
@@ -36,7 +36,7 @@
     ],
     "description": "[AUDIT TEST - kod mantığı değiştirilmedi, recovered baseline] InatBox: film, dizi ve canlı yayın kategorileri için cihaz doğrulama paketi.",
     "fileSize": 52927,
-    "repositoryUrl": "https://github.com/etumen/cs-kraptor",
+    "repositoryUrl": "https://github.com/Qazcto7/cs-kraptor",
     "language": "tr",
     "tvTypes": [
       "Movie",
