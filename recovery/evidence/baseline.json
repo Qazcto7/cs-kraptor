@@ -7,12 +7,12 @@
   "packageSha256": "6e0d6f48a759ab45e1a863eb2c580fc6b60f34434a6fe0c40f18b9655049f9ed",
   "packageBytes": 138860,
   "manifest": {
-    "iconUrl": "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorfavicon.png",
+    "iconUrl": "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorfavicon.png",
     "name": "Kraptor Recovered 2026 | etumen",
-    "description": "Kraptor'un temizlenmeden \u00f6nceki derlenmi\u015f eklentilerinden kurtar\u0131lan ar\u015fiv. Paketler etumen/cs-kraptor builds-recovered dal\u0131ndan gelir.",
+    "description": "Kraptor'un temizlenmeden \u00f6nceki derlenmi\u015f eklentilerinden kurtar\u0131lan ar\u015fiv. Paketler Qazcto7/cs-kraptor builds-recovered dal\u0131ndan gelir.",
     "manifestVersion": 1,
     "pluginLists": [
-      "https://raw.githubusercontent.com/etumen/cs-kraptor/refs/heads/builds-recovered/plugins.json"
+      "https://raw.githubusercontent.com/Qazcto7/cs-kraptor/refs/heads/builds-recovered/plugins.json"
     ]
   }
 }
